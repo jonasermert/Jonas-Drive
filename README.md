@@ -20,6 +20,13 @@ Flutter file sharing app inspired by the uploaded **HiUpload** project. Login, r
 - Delete local entries and try to delete the S3 object
 - ENV-based S3 settings
 
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/Screenshot_1782738128.png" alt="Jonas Drive Screenshot 1" width="45%" />
+  <img src="screenshots/Screenshot_1782798568.png" alt="Jonas Drive Screenshot 2" width="45%" />
+</p>
+
 ## Setup
 
 ```bash
@@ -96,4 +103,3 @@ If SDK 36 is missing, install it with Android Studio SDK Manager or:
 ```bash
 ~/Library/Android/sdk/cmdline-tools/latest/bin/sdkmanager "platforms;android-36" "build-tools;36.0.0"
 ```
-
